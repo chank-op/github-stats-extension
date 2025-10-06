@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Quick Stats",
+  "version": "1.0",
+  "description": "Quick view of a GitHub user's profile and repo stats (public data).",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "github_quick_stats@chankmc.xyz",
+      "update_url": "https://chank-op.github.io/github-quick-stats/updates.json"
+    }
+  },
+
+  "icons": {
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+
+  "permissions": [
+    "storage"
+  ],
+
+  "host_permissions": [
+    "https://api.github.com/*",
+    "https://avatars.githubusercontent.com/*"
+  ],
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GitHub Stats",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  }
+}
