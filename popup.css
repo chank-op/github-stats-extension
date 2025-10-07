@@ -1,0 +1,232 @@
+/* =========================================================
+   COLOR VARIABLES
+   ========================================================= */
+:root {
+  --bg: #0d1117;
+  --card: #0b1220;
+  --muted: #8b949e;
+  --text: #c9d1d9;
+  --accent: #238636;
+  --accent-strong: #2ea44f;
+  --panel-radius: 10px;
+}
+
+/* Light mode fallback */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f6f8fa;
+    --card: #ffffff;
+    --muted: #6e7781;
+    --text: #0b1220;
+    --accent: #2ea44f;
+    --accent-strong: #238636;
+  }
+}
+
+/* =========================================================
+   GLOBAL STYLES
+   ========================================================= */
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  background: transparent;
+  width: 380px;
+  height: 620px;
+  padding: 10px;
+}
+
+/* =========================================================
+   CARD CONTAINER
+   ========================================================= */
+.gh-card {
+  background: linear-gradient(0deg, rgba(0,0,0,0.16), rgba(0,0,0,0.02)), var(--card);
+  border-radius: var(--panel-radius);
+  box-shadow: 0 8px 28px rgba(2,6,23,0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+.gh-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+.title {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.gh-mark {
+  opacity: 0.95;
+}
+
+.header-actions { display: flex; gap: 8px; align-items:center; }
+
+.icon-btn {
+  background: transparent;
+  border: 0;
+  color: var(--muted);
+  font-size: 14px;
+  padding: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.icon-btn:hover { background: rgba(255,255,255,0.03); color: var(--text); }
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+.gh-main { padding: 12px; flex: 1; overflow: auto; }
+
+/* Onboarding */
+.onboard { display: flex; flex-direction: column; gap: 8px; }
+.hidden { display: none; }
+
+input#usernameInput {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.04);
+  background: transparent;
+  color: var(--text);
+  outline: none;
+}
+
+.row { display: flex; justify-content: flex-end; margin-top: 6px; }
+
+/* Buttons */
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn.small { padding: 6px 8px; font-size: 13px; }
+
+/* =========================================================
+   TABS
+   ========================================================= */
+.tabs { display: flex; gap: 6px; margin-bottom: 12px; }
+.tab {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.tab.active {
+  background: rgba(255,255,255,0.03);
+  color: var(--text);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+/* =========================================================
+   PROFILE CARD
+   ========================================================= */
+.profile-card {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.avatar {
+  width: 86px;
+  height: 86px;
+  border-radius: 10px;
+  flex: 0 0 86px;
+  object-fit: cover;
+}
+
+.profile-meta { flex: 1; }
+
+.profile-meta h3 { margin: 0; font-size: 16px; }
+.profile-meta p { margin: 6px 0; color: var(--muted); font-size: 13px; }
+
+.stats-row { display: flex; gap: 8px; margin-top: 8px; flex-wrap:wrap; }
+.stat {
+  background: rgba(255,255,255,0.02);
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* Profile extras area */
+.profile-extras { margin-top: 8px; color: var(--muted); font-size: 13px; }
+
+/* =========================================================
+   REPOS LIST
+   ========================================================= */
+.repos-list { display:flex; flex-direction: column; gap: 8px; }
+
+.repo {
+  display:flex;
+  flex-direction:column;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.02);
+  cursor: pointer;
+}
+
+.repo:hover { background: rgba(255,255,255,0.03); }
+
+.repo .top { display:flex; justify-content:space-between; align-items:center; }
+.repo .name { font-weight:600; }
+.repo .desc { color:var(--muted); font-size:13px; margin-top:6px; }
+.repo .bottom { display:flex; gap:8px; margin-top:8px; flex-wrap:wrap; }
+.badge {
+  display:inline-flex; align-items:center; gap:6px;
+  padding:4px 8px; border-radius:999px; font-size:12px;
+  background: rgba(255,255,255,0.02); color:var(--muted);
+}
+
+/* icon placeholder sizes */
+.octicon { width:14px; height:14px; display:inline-block; vertical-align:middle; }
+
+/* =========================================================
+   REPO DETAIL PANEL
+   ========================================================= */
+.detail-header { display:flex; gap:8px; align-items:center; margin-bottom:8px; }
+.detail-title { font-weight:700; flex:1; text-align:center; }
+
+.repo-detail { padding:8px; border-radius:8px; background: rgba(255,255,255,0.01); color:var(--text); }
+.repo-detail .row { display:flex; justify-content:space-between; gap:8px; margin-top:6px; }
+.repo-detail .label { color:var(--muted); font-size:13px; }
+.repo-detail .value { font-weight:600; }
+
+/* detail actions */
+.detail-actions { display:flex; justify-content:flex-end; gap:8px; margin-top:10px; }
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.gh-footer { padding: 10px; border-top: 1px solid rgba(255,255,255,0.03); font-size:12px; color:var(--muted); text-align:center; }
+.muted { color: var(--muted); font-size:12px; }
