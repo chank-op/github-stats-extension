@@ -1,0 +1,21 @@
+/* Minimal stylesheet: set requested background gradient */
+html, body {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background: linear-gradient(0deg, #160149 0%, #000000 100%);
+}
+
+/* Helper to ensure popup content sits on the gradient */
+#app { 
+	background: transparent;
+	background-repeat: no-repeat;
+  	background-size: cover;
+  	font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  	height: 100vh;
+	color: white;
+}
+
