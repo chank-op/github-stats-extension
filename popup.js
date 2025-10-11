@@ -133,7 +133,7 @@ async function getUserProfile(username) {
 }
 
 async function getUserRepos(username) {
-  // Fetch up to 100 public repos owned by the user
+  // Fetch up to 100 public repos owned by the user (sorted by updated)
   const { json } = await fetchJSON(
     `${API}/users/${encodeURIComponent(username)}/repos?per_page=100&type=owner&sort=updated`
   );

@@ -212,7 +212,7 @@ input#usernameInput {
 .octicon { width:14px; height:14px; display:inline-block; vertical-align:middle; }
 
 /* =========================================================
-   REPO DETAIL PANEL
+   REPOSITORY DETAIL PANEL
    ========================================================= */
 .detail-header { display:flex; gap:8px; align-items:center; margin-bottom:8px; }
 .detail-title { font-weight:700; flex:1; text-align:center; }
